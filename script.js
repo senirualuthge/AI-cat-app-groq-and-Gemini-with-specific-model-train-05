@@ -1,49 +1,3 @@
-// setTimeout(() => {
-//   console.log("First timeout finished");
-
-//     setTimeout(() => {
-//         console.log("Second timeout finished");
-//     }, 1000);
-//     setTimeout(() => {
-//     console.log("third timeout finished");
-//     }, 2000);
-//     setTimeout(() => {
-//     console.log("fourth timeout finished");
-//     }, 3000);
-//     setTimeout(() => {
-//     console.log("fifth timeout finished"); 
-//     },4000);   
-
-
-// }, 2000);
-
-// setTimeout(() => {
-//   console.log("Fifth timeout finished");
-
-//     setTimeout(() => {
-//         console.log("Sixth timeout finished");
-
-//             setTimeout(() => {
-//                 console.log("Seventh timeout finished");
-
-//                 setTimeout(() => {
-//                     console.log("Eighth timeout finished");
-//                     setTimeout(() => {
-//                         console.log("Ninth timeout finished");
-//                             setTimeout(() => {
-//                                 console.log("Tenth timeout finished");
-//                             },1000);
-//                     }, 2000);
-
-//                 }, 3000);
-
-//             }, 4000);
-
-//     }, 5000);
-
-// }, 6000);
-
-
 // Keys are NOT stored in this file. They come from config.js, which is
 // generated from .env by `node scripts/make-config.js` and is gitignored.
 const CONFIG = window.APP_CONFIG || {};
@@ -68,7 +22,6 @@ async function askModel() {
   if (!question) return;
 
   btnSend.disabled = true;
-  console.log("Sending:", question);
 
   const requestOptions = {
     method: "POST",
@@ -90,7 +43,6 @@ async function askModel() {
     }
 
     const result = await response.json();
-    console.log("Raw response:", result);
 
     const message = result.output.find((item) => item.type === "message");
     const answer = message?.content?.find((part) => part.type === "output_text")?.text;

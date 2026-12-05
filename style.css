@@ -1,34 +1,20 @@
-
 :root {
   --accent: #38bdf8;
   --accent-hover: #0ea5e9;
   --accent-ring: rgba(56, 189, 248, 0.3);
-  --bg: #f8fafc;
   --surface: #fff;
   --surface-2: #f1f5f9;
   --border: #e2e8f0;
   --text: #1e293b;
   --muted: #64748b;
-  --danger: #ef4444;
-  --danger-bg: #fef2f2;
-  --danger-border: #fecaca;
   --bubble-user: #38bdf8;
   --radius: 12px;
-  --shadow: rgba(0, 0, 0, 0.08) ;
+  --shadow: rgba(0, 0, 0, 0.08);
 }
-*{
-    box-sizing: border-box;
-}
-.backdrop-blur {
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-}
-.background-blur {
-  background: rgba(31, 107, 230, 0.6);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-}   
 
+* {
+  box-sizing: border-box;
+}
 
 body {
   margin: 0;
@@ -40,7 +26,6 @@ body {
   font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   font-size: 16px;
 }
-
 
 .chat {
   width: min(760px, 100%);
@@ -138,13 +123,14 @@ body {
   background: var(--bubble-user);
   border-bottom-right-radius: 6px;
   box-shadow: 0 10px 22px -14px var(--accent);
-} 
- .message.bot .bubble {
+}
+
+.message.bot .bubble {
   color: var(--text);
   background: var(--surface-2);
   border: 1px solid var(--border);
   border-bottom-left-radius: 6px;
-} 
+}
 
 .chatline {
   display: flex;
@@ -210,4 +196,3 @@ body {
   outline: 2px solid var(--accent);
   outline-offset: 3px;
 }
-
