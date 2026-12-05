@@ -1,7 +1,3 @@
-// Generates config.js from .env for the static browser app.
-// Usage: node scripts/make-config.js
-//
-// .env  ->  config.js  (gitignored, loaded by index.html before script.js)
 
 const fs = require("fs");
 const path = require("path");
