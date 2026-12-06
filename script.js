@@ -1,5 +1,3 @@
-// Keys are NOT stored in this file. They come from config.js, which is
-// generated from .env by `node scripts/make-config.js` and is gitignored.
 const CONFIG = window.APP_CONFIG || {};
 
 const GROQ_API_URL = CONFIG.GROQ_API_URL || "https://api.groq.com/openai/v1/responses";
